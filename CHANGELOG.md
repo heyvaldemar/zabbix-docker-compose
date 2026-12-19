@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.10.3] - 2026-12-19
+
 ### Security
 
 - **`postgres:15` was rebuilt upstream**; the pin moved from `sha256:3b20550d48c2…` to `sha256:dc4093953f10…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
