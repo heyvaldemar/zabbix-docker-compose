@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.10.4] - 2026-12-22
+
 ### Changed
 
 - **`zabbix/zabbix-web-nginx-pgsql:7.0.32-ubuntu` moved to `zabbix/zabbix-web-nginx-pgsql:7.0.33-ubuntu`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
